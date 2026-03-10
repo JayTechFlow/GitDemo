@@ -1,0 +1,1 @@
+console.log('localStorage urlConfig:', localStorage.getItem('urlConfig'))
